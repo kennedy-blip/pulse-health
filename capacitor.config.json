@@ -1,0 +1,8 @@
+{
+  "appId": "com.pulsehealth.app",
+  "appName": "Pulse-Health",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false
+  }
+}
